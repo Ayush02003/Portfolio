@@ -3,10 +3,19 @@ import { Award, Calendar, ExternalLink, ShieldCheck } from "lucide-react";
 import genAICertificate from "../assets/Certificate/Gen AI Certificate.pdf";
 import deepLearningCertificate from "../assets/Certificate/Deep Learning.pdf";
 import adsCertificate from "../assets/Certificate/Advanced Distributed Systems.pdf";
+import awsCloudCertificate from "../assets/Certificate/AWS Cloud Foundations.pdf";  
 const Certificates = () => {
   const certifications = [
     {
       id: 1,
+      title: "AWS Academy Graduate - Cloud Foundations",
+      issuer: "AWS Academy",
+      date: "Dec 2026",
+      link: awsCloudCertificate, // "https://www.credly.com/go/R0dFEPlo" for the live badge
+      desc: "Completed 20 hours of training covering core AWS cloud concepts, core services, security, architecture, pricing, and support.",
+    },
+    {
+      id: 2,
       title: "Generative AI with Large Language Models",
       issuer: "DeepLearning.AI / AWS",
       date: "Feb 2026",
@@ -14,7 +23,7 @@ const Certificates = () => {
       desc: "Learned generative AI concepts, large language models, prompt engineering, and real-world AI applications.",
     },
     {
-      id: 2,
+      id: 3,
       title: "Deep Learning",
       issuer: "NPTEL / IIT Madras",
       date: "Jan-Apr 2024",
@@ -22,7 +31,7 @@ const Certificates = () => {
       desc: "Explored neural networks, deep learning architectures, model training, and artificial intelligence concepts.",
     },
     {
-      id: 3,
+      id: 4,
       title: "Advanced Distributed Systems",
       issuer: "NPTEL / IIT Madras",
       date: "Jul-Oct 2023",

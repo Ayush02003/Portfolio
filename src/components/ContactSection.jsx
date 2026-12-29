@@ -12,7 +12,10 @@ const ContactSection = () => {
     const email = e.target.email.value;
     const message = e.target.message.value;
 
-    const gmailLink = `https://mail.google.com/mail/?view=cm&fs=1&to=patelayush11102003@gmail.com&su=Portfolio Contact from ${email}&body=${message}`;
+    const subject = encodeURIComponent(`Portfolio Contact from ${email}`);
+    const body = encodeURIComponent(message);
+
+    const gmailLink = `https://mail.google.com/mail/?view=cm&fs=1&to=patelayush11102003@gmail.com&su=${subject}&body=${body}`;
 
     window.open(gmailLink, "_blank");
   };
@@ -28,7 +31,7 @@ const ContactSection = () => {
       id: 2,
       icon: FaPhone,
       title: "Phone",
-      value: "+91 7359575117",
+      value: "+1 (249) 869 6724",
       link: null,
     },
     {
@@ -42,7 +45,7 @@ const ContactSection = () => {
       id: 4,
       icon: FaMapMarkerAlt,
       title: "Location",
-      value: "Gujarat, India",
+      value: "Windsor, ON, Canada",
       link: null,
     },
   ];
