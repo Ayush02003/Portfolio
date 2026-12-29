@@ -3,23 +3,31 @@ import educ from "../assets/educ.png";
 import { Calendar, CheckCircle, GraduationCap } from "lucide-react";
 const Education = () => {
   const educationData = [
-    {
-      id: 1,
-      degree: "Bachelor of Computer Engineering",
-      institute: "Birla Vishvakarma Mahavidyalaya",
-      duration: "2022-2025",
-      details:
-        "Pursued advanced studies in computer engineering with a focus on software development, web technologies, database management, and modern application development.",
-    },
-    {
-      id: 2,
-      degree: "Diploma in Computer Engineering",
-      institute: "Government Polytechnic Himatnagar",
-      duration: "2019-2022",
-      details:
-        "Built a strong foundation in programming, computer fundamentals, database systems, and practical software development concepts.",
-    },
-  ];
+  {
+    id: 1,
+    degree: "Master of Applied Computing",
+    institute: "University of Windsor, ON, Canada",
+    duration: "2026 - 2028 (Expected)",
+    details:
+      "Pursuing graduate studies in applied computing with a focus on advanced algorithms, software engineering, cloud computing, and AI-driven systems.",
+  },
+  {
+    id: 2,
+    degree: "Bachelor of Technology in Computer Engineering",
+    institute: "Birla Vishvakarma Mahavidyalaya",
+    duration: "2022 - 2025",
+    details:
+      "Pursued advanced studies in computer engineering with a focus on software development, web technologies, database management, and modern application development.",
+  },
+  {
+    id: 3,
+    degree: "Diploma in Computer Engineering",
+    institute: "Government Polytechnic Himatnagar",
+    duration: "2019 - 2022",
+    details:
+      "Built a strong foundation in programming, computer fundamentals, database systems, and practical software development concepts.",
+  },
+];
   return (
     <section className="text-white py-20 overflow-x-hidden" id="education">
       <div className="maw-w-7xl mx-auto px-6 lg:px-16">
